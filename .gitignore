@@ -1,0 +1,7 @@
+# 编译产物
+multi
+multi_real
+*.o
+
+# 运行产物（jpg 图片）
+*.jpg
